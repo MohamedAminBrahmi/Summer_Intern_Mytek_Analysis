@@ -1,0 +1,40 @@
+tv ***
+laptop ***
+printer = imprimante 300-18899****
+climatiseur *****
+ordinateur bureautique 830-19599**
+ecran 250-18899***
+scanner 200-18899***
+montre connectee 25-18899***
+Réfrigérateur 899-18899***
+serveurs 1233-34099***
+tablettes tactiles 245-1249***
+camera 99-4999***
+switch 201-3690**
+Lavage 186-3899**
+Chauffage 247-5299**
+Cuisson 178-4499**
+congelateur 638-39990**
+machine a cafe 296-2279**
+salon 300-1199**
+four 300-2699**
+Cuisinière à Gaz 299-4499**
+lave vaisselle 306-2799**
+byciclette 313-4999***
+chaise 308-1699***
+moto 2492-5599***
+
+Disque Dur interne
+Disque Dur externe
+Carte Mère Carte Mère
+Carte graphique Carte graphique
+Micro Casque
+ipad
+Haut Parleur Haut Parleur
+Poussette
+Scooter 2294-10899
+Onduleur 4-20349
+Aspirateur 298-3799
+
+
+
